@@ -69,7 +69,7 @@
     "reflect-metadata": "^0.1.13",
     "restify": "^10.0.0",
     "tsyringe": "^4.8.0",
-    "uuid": "^9.0.1",
+    "uuid": "^14.0.0",
     "vectra": "^0.6.0",
     "winston": "^3.9.0",
     "zod": "^3.22.4"
